@@ -238,9 +238,6 @@ export default function Home() {
               )}
             </div>
           </div>
-          <p className="mt-3 text-center text-[0.7rem] text-muted/60">
-            Powered by Google Gemini via the Vercel AI SDK · Demo by Ramit
-          </p>
         </section>
       </main>
     </div>
